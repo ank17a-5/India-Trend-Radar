@@ -1,22 +1,22 @@
 ﻿section,metric,value
 Prophet Forecast,Forecast Count,30
-Prophet Forecast,Average Forecast,0.2332494456730986
-Prophet Forecast,Minimum Forecast,0.22871868304910647
-Prophet Forecast,Maximum Forecast,0.23817446603298523
-Prophet Forecast,Forecast Std Dev,0.0026317807842975573
-Prophet Forecast,Average Confidence Width,0.10453880917336014
-Virality Model,Accuracy,0.7067564429997678
-Virality Model,Precision,0.5505226480836237
-Virality Model,Recall,0.3511111111111111
-Virality Model,F1 Score,0.4287652645861601
-Virality Model,Confusion Matrix,"[[2570, 387], [876, 474]]"
-Anomaly Detection (Isolation Forest vs Final),Accuracy,0.8938936614813094
+Prophet Forecast,Average Forecast,0.2271556705840114
+Prophet Forecast,Minimum Forecast,0.22616909477157587
+Prophet Forecast,Maximum Forecast,0.22798496255803666
+Prophet Forecast,Forecast Std Dev,0.0004475689072872915
+Prophet Forecast,Average Confidence Width,0.10210268909077633
+Virality Model,Accuracy,0.7242147471597238
+Virality Model,Precision,0.5590200445434298
+Virality Model,Recall,0.37351190476190477
+Virality Model,F1 Score,0.44781445138269405
+Virality Model,Confusion Matrix,"[[2749, 396], [842, 502]]"
+Anomaly Detection (Isolation Forest vs Final),Accuracy,0.890844286032524
 Anomaly Detection (Isolation Forest vs Final),Precision,1.0
-Anomaly Detection (Isolation Forest vs Final),Recall,0.3209509658246657
-Anomaly Detection (Isolation Forest vs Final),F1 Score,0.4859392575928009
-Anomaly Detection (Z-Score vs Final),Accuracy,0.9983747387973068
+Anomaly Detection (Isolation Forest vs Final),Recall,0.3
+Anomaly Detection (Isolation Forest vs Final),F1 Score,0.46153846153846156
+Anomaly Detection (Z-Score vs Final),Accuracy,1.0
 Anomaly Detection (Z-Score vs Final),Precision,1.0
-Anomaly Detection (Z-Score vs Final),Recall,0.9895988112927192
-Anomaly Detection (Z-Score vs Final),F1 Score,0.9947722180731889
-India Trend Score,Describe,"{'forecast_score': {'count': 4307.0, 'mean': 0.23817446603298523, 'std': 0.0, 'min': 0.23817446603298523, '25%': 0.23817446603298523, '50%': 0.23817446603298523, '75%': 0.23817446603298523, 'max': 0.23817446603298523}, 'predicted_viral': {'count': 4307.0, 'mean': 0.19990712793127466, 'std': 0.39997676513194935, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 1.0}, 'viral_probability': {'count': 4307.0, 'mean': 0.19988293913763522, 'std': 0.3990671582070601, 'min': 9.856872e-05, '25%': 0.00010351232, '50%': 0.00051731337, '75%': 0.0005598214, 'max': 0.99974304}, 'is_anomaly': {'count': 4307.0, 'mean': 0.15625725563036916, 'std': 0.363141217229464, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 1.0}, 'anomaly_score': {'count': 4307.0, 'mean': 0.1005213903985757, 'std': 0.11290882322500505, 'min': 0.0, '25%': 0.006507007976504104, '50%': 0.06486660502672492, '75%': 0.1494403065421014, 'max': 0.9999999987788017}, 'india_trend_score': {'count': 4307.0, 'mean': 0.27620684931506845, 'std': 0.3297824403353527, 'min': 0.1571, '25%': 0.2096, '50%': 0.2135, '75%': 0.2189, 'max': 13.3122}, 'trend_rank': {'count': 4307.0, 'mean': 2154.0, 'std': 1243.4681338900486, 'min': 1.0, '25%': 1077.5, '50%': 2154.0, '75%': 3230.5, 'max': 4307.0}}"
-India Trend Score,Correlation Matrix,"{'forecast_score': {'forecast_score': nan, 'predicted_viral': nan, 'viral_probability': nan, 'is_anomaly': nan, 'anomaly_score': nan, 'india_trend_score': nan, 'trend_rank': nan}, 'predicted_viral': {'forecast_score': nan, 'predicted_viral': 1.0, 'viral_probability': 0.999947882422211, 'is_anomaly': 0.37967386813538045, 'anomaly_score': 0.3992747539351797, 'india_trend_score': 0.3831060297387886, 'trend_rank': -0.6865085752522494}, 'viral_probability': {'forecast_score': nan, 'predicted_viral': 0.999947882422211, 'viral_probability': 1.0, 'is_anomaly': 0.37954491459182876, 'anomaly_score': 0.39925606850066925, 'india_trend_score': 0.383412094483251, 'trend_rank': -0.6867179023204794}, 'is_anomaly': {'forecast_score': nan, 'predicted_viral': 0.37967386813538045, 'viral_probability': 0.37954491459182876, 'is_anomaly': 1.0, 'anomaly_score': 0.7780873588215435, 'india_trend_score': 0.3165203022043635, 'trend_rank': -0.3606975063841281}, 'anomaly_score': {'forecast_score': nan, 'predicted_viral': 0.3992747539351797, 'viral_probability': 0.39925606850066925, 'is_anomaly': 0.7780873588215435, 'anomaly_score': 1.0, 'india_trend_score': 0.4653983214897587, 'trend_rank': -0.18078265407838612}, 'india_trend_score': {'forecast_score': nan, 'predicted_viral': 0.3831060297387886, 'viral_probability': 0.383412094483251, 'is_anomaly': 0.3165203022043635, 'anomaly_score': 0.4653983214897587, 'india_trend_score': 1.0, 'trend_rank': -0.31720412626347544}, 'trend_rank': {'forecast_score': nan, 'predicted_viral': -0.6865085752522494, 'viral_probability': -0.6867179023204794, 'is_anomaly': -0.3606975063841281, 'anomaly_score': -0.18078265407838612, 'india_trend_score': -0.31720412626347544, 'trend_rank': 1.0}}"
+Anomaly Detection (Z-Score vs Final),Recall,1.0
+Anomaly Detection (Z-Score vs Final),F1 Score,1.0
+India Trend Score,Describe,"{'forecast_score': {'count': 4489.0, 'mean': 0.2268813284475255, 'std': 2.775866764210936e-17, 'min': 0.22688132844752548, '25%': 0.22688132844752548, '50%': 0.22688132844752548, '75%': 0.22688132844752548, 'max': 0.22688132844752548}, 'predicted_viral': {'count': 4489.0, 'mean': 0.2000445533526398, 'std': 0.40007797565769204, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 1.0}, 'viral_probability': {'count': 4489.0, 'mean': 0.200032645999354, 'std': 0.3991527429008964, 'min': 7.789658e-05, '25%': 0.00011332695, '50%': 0.0004671893, '75%': 0.00047796842, 'max': 0.99975175}, 'is_anomaly': {'count': 4489.0, 'mean': 0.1559367342392515, 'std': 0.3628357704982489, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 1.0}, 'anomaly_score': {'count': 4489.0, 'mean': 0.0991046960315647, 'std': 0.11004393124642724, 'min': 0.0, '25%': 0.006507807106777008, '50%': 0.08616353729865617, '75%': 0.14366267756215115, 'max': 0.9999999987837795}, 'india_trend_score': {'count': 4489.0, 'mean': 0.27326720873245713, 'std': 0.3210996020574103, 'min': 0.1568, '25%': 0.2072, '50%': 0.2127, '75%': 0.2179, 'max': 12.9116}, 'trend_rank': {'count': 4489.0, 'mean': 2245.0, 'std': 1296.0070087259046, 'min': 1.0, '25%': 1123.0, '50%': 2245.0, '75%': 3367.0, 'max': 4489.0}}"
+India Trend Score,Correlation Matrix,"{'forecast_score': {'forecast_score': nan, 'predicted_viral': nan, 'viral_probability': nan, 'is_anomaly': nan, 'anomaly_score': nan, 'india_trend_score': nan, 'trend_rank': nan}, 'predicted_viral': {'forecast_score': nan, 'predicted_viral': 1.0, 'viral_probability': 0.999817116196692, 'is_anomaly': 0.36526869713321314, 'anomaly_score': 0.38429671507366775, 'india_trend_score': 0.38244333150741955, 'trend_rank': -0.6865977135184241}, 'viral_probability': {'forecast_score': nan, 'predicted_viral': 0.999817116196692, 'viral_probability': 1.0, 'is_anomaly': 0.365168956391747, 'anomaly_score': 0.38422411823394187, 'india_trend_score': 0.38270149900244066, 'trend_rank': -0.6868387806697144}, 'is_anomaly': {'forecast_score': nan, 'predicted_viral': 0.36526869713321314, 'viral_probability': 0.365168956391747, 'is_anomaly': 1.0, 'anomaly_score': 0.7760335017250887, 'india_trend_score': 0.2974770693507062, 'trend_rank': -0.3415323376269175}, 'anomaly_score': {'forecast_score': nan, 'predicted_viral': 0.38429671507366775, 'viral_probability': 0.38422411823394187, 'is_anomaly': 0.7760335017250887, 'anomaly_score': 1.0, 'india_trend_score': 0.46413490799956186, 'trend_rank': -0.1689648723638795}, 'india_trend_score': {'forecast_score': nan, 'predicted_viral': 0.38244333150741955, 'viral_probability': 0.38270149900244066, 'is_anomaly': 0.2974770693507062, 'anomaly_score': 0.46413490799956186, 'india_trend_score': 1.0, 'trend_rank': -0.3172203996885518}, 'trend_rank': {'forecast_score': nan, 'predicted_viral': -0.6865977135184241, 'viral_probability': -0.6868387806697144, 'is_anomaly': -0.3415323376269175, 'anomaly_score': -0.1689648723638795, 'india_trend_score': -0.3172203996885518, 'trend_rank': 1.0}}"
